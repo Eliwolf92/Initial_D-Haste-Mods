@@ -9,3 +9,4 @@
 3. In Visual Studio, create a new project and use "Haste Steam Workshop Mod" as the template.
    - You may have to scroll down to see it.
 "# Initial_D-Haste-Mods" 
+# Initial_D-Haste-Mods
